@@ -1,0 +1,10 @@
+config STALL_MICS_RED_BASELINE
+    int "SEN0377 clean-air RED baseline in ADC counts (0 = raw only)"
+    range 0 65534
+    default 0
+    help
+        Record power_raw minus red_raw for THIS sensor in known clean air
+        after at least 30 minutes of continuous warm-up and a stable reading.
+        Use the median of a stable measurement series. Enter 0 for an
+        uncharacterized sensor. Values derived from the vendor RED curves
+        are cross-sensitive single-gas estimates.

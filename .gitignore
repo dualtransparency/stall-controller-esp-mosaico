@@ -1,0 +1,11 @@
+**/.gateway/
+**/__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
+firmware/build/
+firmware/managed_components/
+firmware/board-sdk
+firmware/sdkconfig
+firmware/sdkconfig.old

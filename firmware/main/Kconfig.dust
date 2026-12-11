@@ -1,0 +1,7 @@
+config STALL_SHARP_DUST
+    bool "Enable wired GP2Y1010AU0F on GPIO17 / GPIO47"
+    default n
+    help
+        Requires the inverting LED driver and 10k/4.7k divider in docs/hardware.md.
+        Generates a continuous 100 Hz LED pulse on GPIO17. The default build
+        leaves both pins alone. Uses LEDC timer 3, channel 7, and ADC unit 1.

@@ -1,0 +1,4 @@
+menu "Stall controller"
+rsource "Kconfig.mics"
+rsource "Kconfig.dust"
+endmenu

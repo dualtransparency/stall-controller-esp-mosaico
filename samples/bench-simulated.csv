@@ -1,0 +1,4 @@
+﻿device,position,source,host_received_utc,schema,seq,uptime_ms,pump,bme,temp_c,rh_pct,pressure_hpa,gas_model,gas,eco2_ppm,tvoc_ppb,mics,ox_raw,red_raw,power_raw,nh3_est_ppm,co_est_ppm,ch4_est_ppm,dust,dust_adc,dust_vo_mv
+SIMULATED,bench,bench-simulated.jsonl,,1,0,100,disabled,missing,,,,unknown,missing,,,missing,,,,,,,disabled,,
+SIMULATED,bench,bench-simulated.jsonl,,1,5,5100,disabled,ok,-1.0,54.3,1012.4,CCS811,warming,,,warming,418,517,990,,,,disabled,,
+SIMULATED,bench,bench-simulated.jsonl,,1,1805,1805100,disabled,missing,,,,CCS811,ok,445,7,raw_only,410,505,997,,,,disabled,,
