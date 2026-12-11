@@ -26,7 +26,7 @@ Linux 系统需有 Bash、C11 编译器和 Python 3。在仓库根目录执行�
 
 ## 在主板上运行
 
-1. 按[构建说明](docs/build.md)准备匹配的工具链。执行 `firmware/build.sh release` 会生成 `release/stall_controller.irisfw` 及校验文件。
+1. 克隆仓库后即可使用 `release/stall_controller.irisfw`，也可[下载包含固件、校验值和依赖声明的 1.0.1 发布包](https://github.com/dualtransparency/stall-controller-esp-mosaico/releases/tag/v1.0.1)。运行 `(cd release && sha256sum -c SHA256SUMS)` 校验安装包。若需改动代码或启用粉尘通道，按[构建说明](docs/build.md)从源码构建。
 2. 在 Linux 上通过 USB 连接目标主板并进入 Vibe Mode。在仓库根目录执行下列命令，核对板卡身份。安装会替换当前应用，需要保留的旧应用应先备份。
 
    ```bash
@@ -39,3 +39,5 @@ Linux 系统需有 Bash、C11 编译器和 Python 3。在仓库根目录执行�
 3. 屏幕上的 Sample 约每秒递增，USB 输出同序号的 JSON，机内文件每五个样本保存一行。单击 **Finish recording** 可结束本次文件写入。执行 `./tools/device.sh files` 打开本地 Workbench，从 **Files → stall** 取回 JSONL。
 
 1.0.1 在仅接 USB 的主板上取得了 111 条连续实时样本，板载存储读回 59 行。外接数字模块当时没有应答，粉尘和气泵保持关闭。接好传感器后的计量精度和泵启停时的整机表现仍待实测。[实板样本与验证结果](samples/README.md)
+
+Bosch 驱动附带[原始许可](firmware/main/bosch/LICENSE)。已编译固件的依赖声明见[固件随附通知](release/notices/THIRD_PARTY_NOTICES.md)。接线 PDF 所用的字体说明见[文档字体通知](docs/font-notices/)。
